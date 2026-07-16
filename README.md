@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Bihar Web Official 👋
 
-<!--
-**Biharweb-official/Biharweb-official** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Website Development For All - Bihar's Own Web Agency
 
-Here are some ideas to get you started:
+> We build fast, modern & affordable websites for Schools, Coaching, Shops & Startups.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![WhatsApp](https://img.shields.io/badge/Chat%20on-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919142168189?text=Hi%20Bihar%20Web%20Official%2C%20I%20need%20a%20website)
+[![Website](https://img.shields.io/badge/Visit-Website-blue?style=for-the-badge)](https://biharweb-official.github.io)
+[![Location](https://img.shields.io/badge/Location-Madhepura,%20Bihar-red?style=for-the-badge)](#)
+
+---
+
+### 💼 What We Do
+- 🏫 *School Websites* - Admission form, Results, Gallery
+- 🛍️ *Business Websites* - For Shops, Clinics, Coaching
+- ⚡ *Fast & Mobile Frien…
